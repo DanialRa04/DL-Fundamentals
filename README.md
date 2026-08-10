@@ -1,6 +1,6 @@
-# AI Journey DL
+# Deep Learning Fundamentals
 
-Deep-learning fundamentals and short practice notebooks collected while learning with TensorFlow, Keras, NumPy, and supporting Python tools.
+Clean, executable notebooks from my deep-learning study journey. The collection covers numerical foundations, tabular workflows, visualization, convolution, recurrent models, and autoencoders with TensorFlow, Keras, NumPy, and supporting Python tools.
 
 ## Notebook map
 
